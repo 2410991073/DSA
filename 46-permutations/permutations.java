@@ -8,18 +8,18 @@ class Solution {
         return ans;
     }
     private void helper(int[]nums,List<List<Integer>>ans,List<Integer>list,boolean[]used){
-        if(list.size()==nums.length){
-            ans.add(new ArrayList<>(list));
-            return ;
+       if(list.size()==nums.length){
+        ans.add(new ArrayList<>(list));
+        return ;
+       }
+       for(int i=0;i<nums.length;i++){
+        if(!used[i]){
+            list.add(nums[i]);
+            used[i]=true;
+            helper(nums,ans,list,used);
+            used[i]=false;
+            list.remove(list.size()-1);
         }
-        for(int i=0;i<nums.length;i++){
-            if(!used[i]){
-                list.add(nums[i]);
-                used[i]=true;
-                helper(nums,ans,list,used);
-                used[i]=false;
-                list.remove(list.size()-1);
-            }
-        }
+       }
     }
 }
