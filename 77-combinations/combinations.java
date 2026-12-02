@@ -4,9 +4,8 @@ class Solution {
         List<Integer>path=new ArrayList<>();
         solve(1,ans,path,n,k);
         return ans;
-
     }
-    void solve(int start,List<List<Integer>>ans,List<Integer>path,int n,int k){
+    private void solve(int start,List<List<Integer>>ans,List<Integer>path,int n,int k){
         if(path.size()==k){
             ans.add(new ArrayList<>(path));
             return ;
