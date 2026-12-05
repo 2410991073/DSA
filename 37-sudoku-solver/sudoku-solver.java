@@ -6,7 +6,8 @@ class Solution {
             for(int j=0;j<9;j++){
                 board[i][j]=grid[i][j];
             }
-        }
+        } 
+        
     }
     void solve(char[][] board,int row,int col,char[][]grid){
         if(row==9){
