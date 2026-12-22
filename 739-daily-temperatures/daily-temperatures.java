@@ -15,7 +15,7 @@ class Solution {
         int[]nge=new int[n];
         Stack<Integer>st=new Stack<>();
         for(int i=n-1;i>=0;i--){
-            while(!st.isEmpty()&& temperatures[st.peek()]<=temperatures[i]){
+            while(!st.isEmpty() && temperatures[st.peek()]<=temperatures[i]){
                 st.pop();
             }
             nge[i]=st.isEmpty()?0:st.peek()-i;
